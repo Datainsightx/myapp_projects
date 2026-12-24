@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation (RAG)
+
+A retrieval-augmented generation system answers questions by first finding relevant passages in a collection of documents and then giving those passages to a language model as context.
+
+This repository's rag/rag.py CLI reads UTF-8 Markdown and plain-text files from a documents directory. It splits the text into overlapping chunks, retrieves the most relevant chunks for a question, and asks the generation model to answer using only that context. The answer includes the source file names so readers can trace the information.
+
+To try the sample document, run from the repository root:
+
+python rag/rag.py --question "What is retrieval-augmented generation?"
+
+Add more .txt or .md files to this directory to make them available to the assistant.
